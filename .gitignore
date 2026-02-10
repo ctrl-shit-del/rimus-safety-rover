@@ -1,0 +1,16 @@
+# Documents
+*.docx
+*.pdf
+*.pptx
+
+# Images (optional - include if needed for documentation)
+# *.jpg
+# *.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
